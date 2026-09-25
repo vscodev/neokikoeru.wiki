@@ -1,0 +1,1 @@
+The Neokikoeru wiki on GitHub has moved to [neokikoeru.pages.dev](https://neokikoeru.pages.dev).
